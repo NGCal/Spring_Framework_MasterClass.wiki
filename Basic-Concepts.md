@@ -4,7 +4,4 @@ These are some of the basic concepts utilize for Spring:
 
     Example:
         
-         `
-         class ImportantClass{
-             
-          }`
+         src/main/java/com/training/springbasics/springin10steps/BinarySearch.java
